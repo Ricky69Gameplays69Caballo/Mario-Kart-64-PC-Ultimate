@@ -6,7 +6,7 @@ Follow [Ricky Gameplays on YouTube](https://www.youtube.com/@Ricky_Gameplays-Cab
 
 ## Screenshots
 
-![Player selection with expanded roster](docs/screenshots/player-select-v097.png)
+![Player selection with expanded roster](docs/screenshots/player-select-v0975.png)
 
 ![Amped Up track selection](docs/screenshots/amped-tracks.png)
 
@@ -17,10 +17,15 @@ Follow [Ricky Gameplays on YouTube](https://www.youtube.com/@Ricky_Gameplays-Cab
 ## Added features
 
 - **Up to 16 local players** in Grand Prix, VS and Battle, with optional bots filling race grids.
+- **Expanded character roster**, including Jotaro, DIO and Shadow.
+- **ZA WARUDO** is an optional time-stop item with configurable eligibility and spawn chances.
+- **Balloon Race and Elimination Mode**, adapted from Amped Up. Both modes are in beta.
+- **Custom lap counts** and an optional racer name at the bottom of the screen.
+- **Rear-view camera** activated with Left C.
 - **Change racer class:** press L or R on the character select screen to cycle through classes, changing the selected character’s weight and handling.
 - **AFK takeover:** inactive players become bots after a configurable timeout; controller input immediately restores human control. Bots can use items, with separate race and Battle behavior.
 - **1, 2 or 3 monitors**, improved split-screen layouts, duplicate character selection and saved controller-device assignments.
-- Optional **FPS counter** and **hold Tab to fast-forward**.
+- Optional **FPS counter**, **hold Tab to fast-forward**, and an option to hide the race standings portraits.
 - Adjustable **minimap size and transparency**, including player markers, with a separate shared map on each selected monitor.
 - Expanded results, standings, 9th–16th place graphics and Grand Prix ceremonies.
 - Additional characters and courses, with experimental course-specific improvements.
@@ -34,13 +39,12 @@ Follow [Ricky Gameplays on YouTube](https://www.youtube.com/@Ricky_Gameplays-Cab
 
 ## Download and setup
 
-Download the [releases](https://github.com/Ricky69Gameplays69Caballo/Mario-Kart-64-PC-Ultimate/releases) for Windows, Linux or macOS, extract the archive and follow the included instructions. On Windows, run `Launch-Combined.cmd` or `Spaghettify.exe`. Open **Escape → Multiplayer → Local play** for multiplayer options.
+Download from the [releases page](https://github.com/Ricky69Gameplays69Caballo/Mario-Kart-64-PC-Ultimate/releases), extract the archive and follow the included instructions. On Windows, run `Launch-Combined.cmd` or `Spaghettify.exe`. Open **Escape → Multiplayer → Local play** for multiplayer options.
 
 **A supported US Mario Kart 64 ROM is required separately.** The release does not include the ROM, extracted game archive (`mk64.o2r`), saves, personal settings or logs. Keep the executable and the supplied port resource archive together.
 
 Extended multiplayer, Battle AI and some added course features remain experimental. See the release notes for platform-specific details and testing status.
 
-Recent local development includes widescreen menu artwork and character-set switches; these changes are not yet part of a published release.
 
 ## Source and building
 
